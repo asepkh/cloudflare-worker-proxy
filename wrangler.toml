@@ -1,0 +1,16 @@
+name = "cloudflare-proxy"
+main = "src/index.ts"
+compatibility_date = "2024-02-09"
+
+# Optional: Uncomment to enable specific routes
+# routes = [
+#   { pattern = "proxy.example.com/*", zone_name = "example.com" }
+# ]
+
+# Optional: Environment variables
+# [vars]
+# ALLOWED_ORIGINS = "*"
+
+# Optional: Enable logging
+# [observability]
+# enabled = true
